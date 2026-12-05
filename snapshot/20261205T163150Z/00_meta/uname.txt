@@ -1,0 +1,1 @@
+Linux ecs-rg4qw 5.15.0-204-generic #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux

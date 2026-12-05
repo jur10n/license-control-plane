@@ -1,0 +1,15 @@
+root     tty1                          Sat Dec  5 16:27   still logged in
+reboot   system boot  5.15.0-204-gener Sat Dec  5 16:21   still running
+reboot   system boot  5.15.0-204-gener Sat Dec  5 16:20 - 16:21  (00:01)
+reboot   system boot  5.15.0-204-gener Sat Dec  5 16:17 - 16:20  (00:02)
+reboot   system boot  5.15.0-204-gener Sat Dec  5 16:16 - 16:17  (00:01)
+reboot   system boot  5.15.0-204-gener Sat Dec  5 16:13 - 16:16  (00:02)
+reboot   system boot  5.15.0-204-gener Sat Dec  5 16:12 - 16:13  (00:01)
+reboot   system boot  5.15.0-204-gener Sat Dec  5 13:11 - 16:12  (03:00)
+reboot   system boot  5.15.0-203-gener Tue Nov 17 22:48 - 16:12 (17+17:24)
+reboot   system boot  5.15.0-198-gener Mon Oct 12 09:03 - 22:13 (36+13:10)
+reboot   system boot  5.15.0-30-generi Thu Oct  1 16:38 - 08:35 (10+15:57)
+reboot   system boot  5.15.0-30-generi Thu Oct  1 16:37 - 16:38  (00:00)
+reboot   system boot  5.15.0-30-generi Thu Oct  1 10:59 - 16:37  (05:38)
+
+wtmp begins Thu Oct  1 10:59:14 2026

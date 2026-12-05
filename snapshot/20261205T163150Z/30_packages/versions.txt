@@ -1,0 +1,11 @@
+node            v24.21.0
+npm             11.19.0
+python3         Python 3.10.12
+docker          (absent)
+docker-compose  (absent)
+caddy           v2.11.6 h1:sWxeamdlCZvcH4qeDz8bB0mdxgfYTeqV7HxOjXyIRas=
+sqlite3         3.37.2 2022-01-06 13:25:41 872ba256cbf61d9290b571c0e6d82a20c224ca3ad82971edc46b29818d5dalt1
+git             git version 2.34.1
+openssl         Invalid command '--version'; type "help" for a list.
+nginx           (absent)
+sing-box        Error: unknown flag: --version

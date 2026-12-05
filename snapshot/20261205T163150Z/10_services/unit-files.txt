@@ -1,0 +1,5 @@
+caddy-api.service                          disabled        enabled
+caddy.service                              enabled         enabled
+jur10n-api.service                         enabled         enabled
+kmod-static-nodes.service                  static          -
+sing-box.service                           enabled         enabled

@@ -1,0 +1,23 @@
+total 36
+drwxr-xr-x  9 root   root   4096 Oct  4 05:01 .
+drwxr-xr-x 11 jur10n jur10n 4096 Oct  4 05:01 ..
+drwxr-xr-x  4 root   root   4096 Oct  4 05:01 dist
+drwxr-xr-x  4 root   root   4096 Oct  2 08:09 dist.bak-vpn
+drwxr-xr-x  4 root   root   4096 Oct  2 08:09 dist.old-20261004T045945Z
+drwxr-xr-x  4 root   root   4096 Oct  1 16:56 dist.previous-20261002T061312Z
+drwxr-xr-x  4 root   root   4096 Oct  2 06:13 dist.previous-20261002T063303Z
+drwxr-xr-x  4 root   root   4096 Oct  2 06:33 dist.previous-20261002T063843Z
+drwxr-xr-x  4 root   root   4096 Oct  2 06:38 dist.previous-20261002T064329Z
+--- api ---
+total 52
+drwxr-xr-x  4 jur10n jur10n  4096 Oct  4 05:01 .
+drwxr-xr-x 11 jur10n jur10n  4096 Oct  4 05:01 ..
+-rw-r--r--  1 jur10n jur10n    25 Oct  4 05:01 RELEASE_STAMP
+drwxr-xr-x 49 jur10n jur10n  4096 Oct  2 06:16 node_modules
+-rw-r--r--  1 jur10n jur10n 27315 Aug 29 03:37 package-lock.json
+-rw-r--r--  1 jur10n jur10n   392 Aug 29 03:36 package.json
+drwxr-xr-x  2 jur10n jur10n  4096 Oct  3 20:58 src
+--- logs ---
+total 8
+drwxr-x---  2 jur10n jur10n 4096 Oct  1 16:56 .
+drwxr-xr-x 11 jur10n jur10n 4096 Oct  4 05:01 ..

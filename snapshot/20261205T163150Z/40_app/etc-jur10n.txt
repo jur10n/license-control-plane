@@ -1,0 +1,6 @@
+total 12
+drwxr-x---  2 root root 4096 Oct  1 16:56 .
+drwxr-xr-x 98 root root 4096 Dec  5 16:22 ..
+-rw-------  1 root root  509 Oct  1 16:56 jur10n.env
+--- files (mode/owner/size, no content) ---
+600 root:root        509 /etc/jur10n/jur10n.env

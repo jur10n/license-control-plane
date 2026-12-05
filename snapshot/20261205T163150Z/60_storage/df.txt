@@ -1,0 +1,7 @@
+Filesystem     Type   Size  Used Avail Use% Mounted on
+tmpfs          tmpfs  392M 1012K  391M   1% /run
+/dev/vda1      ext4    58G  4.0G   54G   7% /
+tmpfs          tmpfs  2.0G     0  2.0G   0% /dev/shm
+tmpfs          tmpfs  5.0M     0  5.0M   0% /run/lock
+/dev/vda15     vfat   105M  6.1M   99M   6% /boot/efi
+tmpfs          tmpfs  392M  4.0K  392M   1% /run/user/0

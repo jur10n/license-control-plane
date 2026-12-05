@@ -1,0 +1,12 @@
+Include /etc/ssh/sshd_config.d/*.conf
+Port 22
+PermitRootLogin yes
+KbdInteractiveAuthentication no
+UsePAM yes
+GatewayPorts no
+X11Forwarding yes
+PrintMotd no
+AcceptEnv LANG LC_*
+Subsystem	sftp	/usr/lib/openssh/sftp-server
+PasswordAuthentication yes
+PubkeyAuthentication no

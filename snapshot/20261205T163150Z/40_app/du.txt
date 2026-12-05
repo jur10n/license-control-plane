@@ -1,0 +1,11 @@
+17M	/srv/jur10n/api
+17M	/srv/jur10n/api.previous-20261002T061312Z
+1.8M	/srv/jur10n/api.previous-20261003T170330Z
+1.7M	/srv/jur10n/api.previous-20261004T045945Z
+18M	/srv/jur10n/backups
+6.5M	/srv/jur10n/dashboard
+8.0M	/srv/jur10n/data
+4.0K	/srv/jur10n/logs
+12K	/srv/jur10n/vpn
+---
+69M	/srv/jur10n

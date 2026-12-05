@@ -1,0 +1,24 @@
+total 24
+drwxr-xr-x 2 root root 4096 Dec  5 16:28 .
+drwxr-xr-x 4 root root 4096 Dec  5 16:22 ..
+-rw-r--r-- 1 root root   47 Dec  5 16:28 00-pw.conf
+-rw-r--r-- 1 root root  157 Oct  3 16:51 50-jur10n-key.conf
+-rw-r--r-- 1 root root  112 Oct  1 16:49 50-jur10n-key.conf.bak-20261003T165146Z
+-rw-r--r-- 1 root root   47 Dec  5 16:28 99pw.conf
+### /etc/ssh/sshd_config.d/00-pw.conf
+PasswordAuthentication yes
+PermitRootLogin yes
+### /etc/ssh/sshd_config.d/50-jur10n-key.conf
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+PasswordAuthentication no
+PermitRootLogin prohibit-password
+KbdInteractiveAuthentication no
+### /etc/ssh/sshd_config.d/50-jur10n-key.conf.bak-20261003T165146Z
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+PasswordAuthentication yes
+PermitRootLogin yes
+### /etc/ssh/sshd_config.d/99pw.conf
+PasswordAuthentication yes
+PermitRootLogin yes

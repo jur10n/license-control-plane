@@ -1,0 +1,14 @@
+/srv/jur10n/data
+/srv/jur10n/data/vpn
+/srv/jur10n/data/files
+/srv/jur10n/data/files/resources
+--- file count (names omitted) ---
+7
+--- per-dir size ---
+3.6M	/srv/jur10n/data/app.sqlite3
+32K	/srv/jur10n/data/app.sqlite3-shm
+4.1M	/srv/jur10n/data/app.sqlite3-wal
+396K	/srv/jur10n/data/app.sqlite3.bak-clientdemo-1791058876398
+16K	/srv/jur10n/data/files
+4.0K	/srv/jur10n/data/initial-admin-password
+8.0K	/srv/jur10n/data/vpn

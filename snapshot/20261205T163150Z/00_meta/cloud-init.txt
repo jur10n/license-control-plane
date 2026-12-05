@@ -1,0 +1,5 @@
+/usr/bin/cloud-init 22.1-14-g2e17a0d6-0ubuntu1~22.04.5
+build.info
+cloud.cfg
+cloud.cfg.d
+templates

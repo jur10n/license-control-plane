@@ -1,0 +1,2 @@
+root 0 /root /bin/bash
+nobody 65534 /nonexistent /usr/sbin/nologin

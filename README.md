@@ -1,4 +1,7 @@
-# jur10n VPS 控制平面
+# license-control-plane —— 软件授权控制面
+
+一套自托管的**软件授权 / 激活后台**：卡密、单码登录、机器绑定、IP 策略、心跳保活、远程变量、数据槽快照。
+Fastify + SQLite WAL + React 管理台，Caddy 终止 TLS，systemd 直跑（不用容器）。
 
 独立 Linux VPS 上的后台。不是同级 `cfkv` 里的 `ssjj-cookies` Worker，也不是同级 `webpage` 里的公开站。
 
@@ -30,10 +33,23 @@ jur10n-server/
 ├── dashboard/              # React + Vite 管理台
 ├── examples/               # PyQt6 v2 客户端
 ├── deploy/                 # Caddy、systemd、备份、UFW 模板
+├── snapshot/               # 生产服务器状态快照（已脱敏，含采集工具）
 ├── backups/                # 本地 VPS 快照，含密钥，不提交
 ├── run-pyqt-client.ps1
 └── DEPLOYMENT_GUIDE.md     # 从零部署和迁移
 ```
+
+## 服务器快照（源机器已退役）
+
+原生产机在 2026-12 到期停止续费。退役前做了一次全量只读采集，产物在 [`snapshot/`](snapshot/README.md)：
+
+```text
+snapshot/20261205T163150Z/     47 个文件：systemd 单元原文、Caddyfile、端口、包版本、
+                               env 配置、SQLite schema + 行数、目录结构、登录面
+snapshot/tools/                collect.sh / sanitize.py / run_snapshot.sh，可复现采集
+```
+
+采集**不含业务数据与密钥**（DB 只导 schema，`data/` 只统计文件数，密钥值一律 `<REDACTED>`）。这份快照能回答「当初是怎么跑起来的」，也够照着重建一台。
 
 ## 本地
 
