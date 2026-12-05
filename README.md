@@ -51,6 +51,12 @@ snapshot/tools/                collect.sh / sanitize.py / run_snapshot.sh，可�
 
 采集**不含业务数据与密钥**（DB 只导 schema，`data/` 只统计文件数，密钥值一律 `<REDACTED>`）。这份快照能回答「当初是怎么跑起来的」，也够照着重建一台。
 
+## 安全审计
+
+[`SECURITY-AUDIT.md`](SECURITY-AUDIT.md) 是对同一台机器的一次完整审计（2026-12-06）：按「PHP 危机」暴露的四类共性问题（供应链 / 运行时滞后 / 入口暴露 / 配置失误）逐项对照，含 `npm audit` 明细、补丁清单、暴露面、爆破计数，以及已修 / 未修的分界。
+
+已处置：`fastify 5.12.8`（0 漏洞）、前端依赖去 `latest` 化、112→12 个补丁、fail2ban、初始管理员密码文件移出数据目录。
+
 ## 本地
 
 服务端：
