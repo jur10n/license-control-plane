@@ -57,6 +57,38 @@ snapshot/tools/                collect.sh / sanitize.py / run_snapshot.sh，可�
 
 已处置：`fastify 5.12.8`（0 漏洞）、前端依赖去 `latest` 化、112→12 个补丁、fail2ban、初始管理员密码文件移出数据目录。
 
+## 可 DIY 扩展
+
+本项目刻意做成「稳定内核 + 可插拔外围」，而不是一体化黑盒。下列扩展点都不需要改动核心授权逻辑：
+
+| 扩展点 | 位置 | 改动方式 | 生效成本 |
+|---|---|---|---|
+| 客户端动作 | `server/src/server.js` 的 `ALLOWED_OPS` 与 `/api/v1|v2/client` | 增加一个 `op` 分支即扩一种客户端行为 | 重启服务 + 同步 `API.md` |
+| 鉴权与限流策略 | `requireAdmin` / `requireMutation` / `app.loginBuckets` | 调整会话 TTL、IP 策略、每分钟阈值 | 重启服务，或在面板 `/api/admin/security` 热改 |
+| 管理台页面 | `dashboard/src/` | 增加路由与页面，复用现有 API | 重新 `build` 并发布 `dist/` |
+| 站点与反代 | `deploy/Caddyfile` | 增加站点块、修改响应头、挂载静态目录 | `caddy reload`，无需重建 |
+| 运行时边界 | `deploy/*.service.template` | 调整 systemd 加固项与资源限制 | 重启对应服务 |
+| 旁路服务 | 新增 systemd 单元 + UFW 规则 | 挂一个与原服务完全解耦的独立进程 | 独立启停，不影响授权面 |
+
+### 已加入的改造实例：VPN 模块
+
+`vpn/` 是对上表**「旁路服务」扩展点**的一次完整落地，已在该机器上实际运行：
+
+```text
+sing-box（独立 systemd 单元，TCP/UDP 8443）
+  ├── VLESS + Reality（TCP 8443，伪装 TLS 到 www.microsoft.com）
+  └── Hysteria2（UDP 8443，自签证书）
+
+Caddy  server.example.com/vpn/*  →  /srv/jur10n/vpn/<token>.yaml（静态直出，no-store）
+Fastify GET /api/admin/vpn       →  读 /srv/jur10n/data/vpn/meta.json
+Dashboard /vpn 页                →  展示订阅链接、二维码与导入步骤
+```
+
+这次改造的边界值得记录：**核心授权代码一行未改**，全部通过「新增一个 systemd 单元 + 一段 Caddyfile 路由 + 一个只读端点 + 一个前端页面」接入。这说明扩展面是成立的，代价也清楚——订阅凭证以文件名承载（见 [`SECURITY-AUDIT.md`](SECURITY-AUDIT.md) D1），这是该实例自身的取舍，不影响内核。
+
+照这个模式再加旁路能力的成本，大致是「一只单元文件 + 一段反代规则 + 一个只读端点」。
+
+
 ## 本地
 
 服务端：

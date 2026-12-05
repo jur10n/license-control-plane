@@ -24,6 +24,8 @@
 | `ssh.service` | running | `0.0.0.0:22` |
 | `unattended-upgrades.service` | running | 自动安全更新 |
 
+`sing-box` 这一项是**扩展实例**：它不参与授权逻辑，是照「旁路服务」这个扩展点接入的独立进程，接入方式见主 [`README.md`](../../README.md#已加入的改造实例vpn-模块)。
+
 完整单元原文见 [`10_services/unit-jur10n-api.txt`](10_services/unit-jur10n-api.txt)（含全部 systemd 加固项：`ProtectSystem=strict`、`NoNewPrivileges=true`、`ReadWritePaths=` 白名单、`UMask=0077`）。
 
 ## 端口暴露面
